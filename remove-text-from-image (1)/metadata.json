@@ -1,0 +1,5 @@
+{
+  "name": "Remove Text From Image",
+  "description": "An AI-powered tool specialized in removing text from images and creative editing using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
